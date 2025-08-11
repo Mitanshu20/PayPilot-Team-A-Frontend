@@ -1,0 +1,53 @@
+/* src/components/Navbar.css */
+
+.navbar-custom {
+    background-color: #ffffff; /* White background for the navbar */
+    border-bottom: 1px solid #e2e2e2; /* Light border for subtle separation */
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  }
+  
+  .navbar-brand {
+    font-size: 1.75rem;
+    font-weight: bold;
+    color: #007bff; /* Primary color */
+    transition: color 0.3s ease;
+  }
+  
+  .navbar-brand:hover {
+    color: #0056b3; /* Darker shade on hover */
+  }
+  
+  .navbar-nav .nav-link {
+    color: #343a40; /* Dark gray for text */
+    font-size: 1rem;
+    margin: 0 15px;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .navbar-nav .nav-link:hover {
+    color: #007bff; /* Primary color on hover */
+    transform: scale(1.05); /* Slightly enlarge the link */
+  }
+  
+  .navbar-toggler {
+    border: none;
+  }
+  
+  .navbar-toggler-icon {
+    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30"%3E%3Cpath stroke="%23ffffff" stroke-width="2" d="M5 7h20M5 15h20M5 23h20" /%3E%3C/svg%3E'); /* Custom hamburger icon */
+  }
+  
+  .navbar-collapse {
+    justify-content: flex-end;
+  }
+  
+  .nav-item {
+    margin-left: 15px;
+  }
+  
+  .nav-link.active {
+    font-weight: bold;
+    color: #007bff; /* Highlight active link */
+  }
+  
